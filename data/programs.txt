@@ -1,0 +1,6 @@
+CS-BS|Computer Science|CS|4|136|Dr. Hala Mansour
+IS-BS|Business Informatics|IS|4|132|Dr. Tarek Fahmy
+AI-BS|Artificial Intelligence|AI|4|140|Dr. Nourhan Adel
+AI-DS|Data Science|AI|4|138|Dr. Nourhan Adel
+SE-BS|Software Engineering|SE|4|136|Dr. Omar Sherif
+SE-GD|Game Development|SE|4|130|Dr. Omar Sherif

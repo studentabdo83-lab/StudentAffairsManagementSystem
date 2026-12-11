@@ -1,0 +1,9 @@
+admin|admin123|ADMIN|-|Nadia Roshdy
+h.mansour|teach123|INSTRUCTOR|INS-01|Hala Mansour
+t.fahmy|teach123|INSTRUCTOR|INS-02|Tarek Fahmy
+n.adel|teach123|INSTRUCTOR|INS-03|Nourhan Adel
+o.sherif|teach123|INSTRUCTOR|INS-04|Omar Sherif
+k.nabil|teach123|INSTRUCTOR|INS-05|Karim Nabil
+o.khaled|study123|STUDENT|STU-2026-001|Omar Khaled
+s.nabil|study123|STUDENT|STU-2026-002|Salma Nabil
+m.hassan|study123|STUDENT|STU-2026-008|Mariam Hassan

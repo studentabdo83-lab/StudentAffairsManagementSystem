@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="Aula" default="dist" basedir=".">
+    <description>Builds, tests, and runs the Aula student affairs desktop application.</description>
+
+    <property name="src.dir" value="src"/>
+    <property name="build.dir" value="build"/>
+    <property name="build.classes.dir" value="${build.dir}/classes"/>
+    <property name="dist.dir" value="dist"/>
+    <property name="dist.jar" value="${dist.dir}/Aula.jar"/>
+    <property name="main.class" value="Main"/>
+    <property name="javac.source" value="17"/>
+    <property name="javac.target" value="17"/>
+
+    <target name="clean" description="Delete the build and dist folders.">
+        <delete dir="${build.dir}" quiet="true"/>
+        <delete dir="${dist.dir}" quiet="true"/>
+    </target>
+
+    <target name="init">
+        <mkdir dir="${build.classes.dir}"/>
+        <mkdir dir="${dist.dir}"/>
+    </target>
+
+    <target name="compile" depends="init" description="Compile the source files.">
+        <javac srcdir="${src.dir}" destdir="${build.classes.dir}"
+               includeantruntime="false" encoding="UTF-8"
+               source="${javac.source}" target="${javac.target}" debug="true">
+            <classpath>
+                <pathelement location="${build.classes.dir}"/>
+            </classpath>
+        </javac>
+        <copy todir="${build.classes.dir}">
+            <fileset dir="${src.dir}" excludes="**/*.java"/>
+        </copy>
+    </target>
+
+    <target name="jar" depends="compile" description="Build the runnable jar.">
+        <jar destfile="${dist.jar}" basedir="${build.classes.dir}">
+            <manifest>
+                <attribute name="Main-Class" value="${main.class}"/>
+                <attribute name="Implementation-Title" value="Aula Student Affairs"/>
+                <attribute name="Implementation-Version" value="1.0"/>
+            </manifest>
+        </jar>
+    </target>
+
+    <target name="dist" depends="jar" description="Build everything."/>
+
+    <target name="run" depends="compile" description="Run the application.">
+        <java classname="${main.class}" fork="true" failonerror="true">
+            <classpath>
+                <pathelement location="${build.classes.dir}"/>
+            </classpath>
+            <sysproperty key="app.home" value="${basedir}"/>
+        </java>
+    </target>
+
+    <target name="debug" depends="compile" description="Run the application with the debugger attached.">
+        <java classname="${main.class}" fork="true" failonerror="true">
+            <classpath>
+                <pathelement location="${build.classes.dir}"/>
+            </classpath>
+            <sysproperty key="app.home" value="${basedir}"/>
+            <jvmarg value="-agentlib:jdwp=transport=dt_socket,server=y,suspend=y,address=5005"/>
+        </java>
+    </target>
+</project>

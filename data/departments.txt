@@ -1,0 +1,4 @@
+CS|Computer Science|Faculty of Computers and Artificial Intelligence|Dr. Hala Mansour|1995|dept-computer-lab.jpg|Algorithms, systems and the theory behind them.
+IS|Information Systems|Faculty of Computers and Artificial Intelligence|Dr. Tarek Fahmy|1998|dept-computer-room.jpg|Data, process and the business of software.
+AI|Artificial Intelligence|Faculty of Computers and Artificial Intelligence|Dr. Nourhan Adel|2019|dept-lab.jpg|Learning systems, vision and language.
+SE|Software Engineering|Faculty of Computers and Artificial Intelligence|Dr. Omar Sherif|2005|dept-campus.jpg|Building software that lasts, in teams.

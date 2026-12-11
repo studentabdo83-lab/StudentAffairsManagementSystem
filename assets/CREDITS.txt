@@ -1,0 +1,188 @@
+AULA - STUDENT AFFAIRS MANAGEMENT SYSTEM
+ASSET CREDITS
+
+All photographs below are stored in assets/images and are loaded by the application at run time.
+Every file comes from Wikimedia Commons under the licence shown. No image is generated or traced.
+
+================================================================================================
+
+01. dept-campus.jpg
+    Title   : Modern architecture of university buildings at the campus Roeterseiland; free photo Amsterdam, Fons Heijnsbroek 10-2021.jpg
+    Author  : Fons Heijnsbroek
+    Licence : CC0
+    Terms   : http://creativecommons.org/publicdomain/zero/1.0/deed.en
+    Source  : https://commons.wikimedia.org/wiki/File%3AModern_architecture_of_university_buildings_at_the_campus_Roeterseiland%3B_free_photo_Amsterdam%2C_Fons_Heijnsbroek_10-2021.jpg
+
+02. dept-computer-lab.jpg
+    Title   : COMPUTER LAB IMUV.jpg
+    Author  : RitwickSingh
+    Licence : CC BY-SA 4.0
+    Terms   : https://creativecommons.org/licenses/by-sa/4.0
+    Source  : https://commons.wikimedia.org/wiki/File%3ACOMPUTER_LAB_IMUV.jpg
+
+03. dept-computer-room.jpg
+    Title   : Computer Room 403 in Lab Bldg of Foshan University (Beiyuan).jpg
+    Author  : Caiguanhao
+    Licence : CC BY-SA 3.0
+    Terms   : https://creativecommons.org/licenses/by-sa/3.0
+    Source  : https://commons.wikimedia.org/wiki/File%3AComputer_Room_403_in_Lab_Bldg_of_Foshan_University_%28Beiyuan%29.jpg
+
+04. dept-lab.jpg
+    Title   : Students of Tamale Technical University in a lecture hall.jpg
+    Author  : Stephany5757
+    Licence : CC BY-SA 4.0
+    Terms   : https://creativecommons.org/licenses/by-sa/4.0
+    Source  : https://commons.wikimedia.org/wiki/File%3AStudents_of_Tamale_Technical_University_in_a_lecture_hall.jpg
+
+05. dept-library.jpg
+    Title   : Graz University-Library reading-room.jpg
+    Author  : Dr. Marcus Gossler
+    Licence : CC BY-SA 3.0
+    Terms   : http://creativecommons.org/licenses/by-sa/3.0/
+    Source  : https://commons.wikimedia.org/wiki/File%3AGraz_University-Library_reading-room.jpg
+
+06. graduation.jpg
+    Title   : Massey University graduation procession 02.jpg
+    Author  : Panamitsu
+    Licence : CC BY-SA 4.0
+    Terms   : https://creativecommons.org/licenses/by-sa/4.0
+    Source  : https://commons.wikimedia.org/wiki/File%3AMassey_University_graduation_procession_02.jpg
+
+07. hero-lecture.jpg
+    Title   : Mathematics lecture at the Helsinki University of Technology.jpg
+    Author  : Tungsten
+    Licence : Public domain
+    Source  : https://commons.wikimedia.org/wiki/File%3AMathematics_lecture_at_the_Helsinki_University_of_Technology.jpg
+
+08. staff-01.jpg
+    Title   : 'זליג רבינוביץ.jpg
+    Author  : 7yiddishpiel
+    Licence : CC BY-SA 4.0
+    Terms   : https://creativecommons.org/licenses/by-sa/4.0
+    Source  : https://commons.wikimedia.org/wiki/File%3A%27%D7%96%D7%9C%D7%99%D7%92_%D7%A8%D7%91%D7%99%D7%A0%D7%95%D7%91%D7%99%D7%A5.jpg
+
+09. staff-02.jpg
+    Title   : Jean-Noel Pancrazi portrait mars2026.png
+    Author  : Anne-Marie de Vaivre (AMV Cercle)
+    Licence : CC BY 4.0
+    Terms   : https://creativecommons.org/licenses/by/4.0
+    Source  : https://commons.wikimedia.org/wiki/File%3AJean-Noel_Pancrazi_portrait_mars2026.png
+
+10. staff-03.jpg
+    Title   : "Anasín Moanína, 11.05.20, Radolfzell, Deutschland.jpg".jpg
+    Author  : Anasín Moanína
+    Licence : CC BY-SA 4.0
+    Terms   : https://creativecommons.org/licenses/by-sa/4.0
+    Source  : https://commons.wikimedia.org/wiki/File%3A%22Anas%C3%ADn_Moan%C3%ADna%2C_11.05.20%2C_Radolfzell%2C_Deutschland.jpg%22.jpg
+
+11. staff-04.jpg
+    Title   : 13072020 - Hannah Neumann by Lennart Kleinschmidt.jpg
+    Author  : Leyyart
+    Licence : CC BY-SA 4.0
+    Terms   : https://creativecommons.org/licenses/by-sa/4.0
+    Source  : https://commons.wikimedia.org/wiki/File%3A13072020_-_Hannah_Neumann_by_Lennart_Kleinschmidt.jpg
+
+12. staff-05.jpg
+    Title   : Chris Meniw 2026.jpg
+    Author  : Lualamorales (Christian Walter Meniw)
+    Licence : CC BY-SA 4.0
+    Terms   : https://creativecommons.org/licenses/by-sa/4.0
+    Source  : https://commons.wikimedia.org/wiki/File%3AChris_Meniw_2026.jpg
+
+13. student-01.jpg
+    Title   : "Єрмаков Богдан Олександрович , 1985 року народження.".jpg
+    Author  : Bogdan.paint
+    Licence : CC BY-SA 4.0
+    Terms   : https://creativecommons.org/licenses/by-sa/4.0
+    Source  : https://commons.wikimedia.org/wiki/File%3A%22%D0%84%D1%80%D0%BC%D0%B0%D0%BA%D0%BE%D0%B2_%D0%91%D0%BE%D0%B3%D0%B4%D0%B0%D0%BD_%D0%9E%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%BE%D0%B2%D0%B8%D1%87_%2C_1985_%D1%80%D0%BE%D0%BA%D1%83_%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%B6%D0%B5%D0%BD%D0%BD%D1%8F.%22.jpg
+
+14. student-02.jpg
+    Title   : $UBZ .jpg
+    Author  : Godswitness111
+    Licence : CC BY-SA 4.0
+    Terms   : https://creativecommons.org/licenses/by-sa/4.0
+    Source  : https://commons.wikimedia.org/wiki/File%3A%24UBZ_.jpg
+
+15. student-03.jpg
+    Title   : ( J spaz ) JOSEPH REAVES.jpg
+    Author  : Mustafa1019
+    Licence : CC BY-SA 4.0
+    Terms   : https://creativecommons.org/licenses/by-sa/4.0
+    Source  : https://commons.wikimedia.org/wiki/File%3A%28_J_spaz_%29_JOSEPH_REAVES.jpg
+
+16. student-04.jpg
+    Title   : (c) www.stefanjoham.com-2052.jpg
+    Author  : Stefan Joham
+    Licence : CC BY-SA 3.0 de
+    Terms   : https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
+    Source  : https://commons.wikimedia.org/wiki/File%3A%28c%29_www.stefanjoham.com-2052.jpg
+
+17. student-05.jpg
+    Title   : --ZOK0i0KGk.jpg
+    Author  : N1k1t0rych
+    Licence : CC BY-SA 4.0
+    Terms   : https://creativecommons.org/licenses/by-sa/4.0
+    Source  : https://commons.wikimedia.org/wiki/File%3A--ZOK0i0KGk.jpg
+
+18. student-06.jpg
+    Title   : "Are you really catching Me?" (147038811).jpg
+    Author  : Pedro Ribeiro Simões from Lisboa, Portugal
+    Licence : CC BY 2.0
+    Terms   : https://creativecommons.org/licenses/by/2.0
+    Source  : https://commons.wikimedia.org/wiki/File%3A%22Are_you_really_catching_Me%3F%22_%28147038811%29.jpg
+
+19. student-07.jpg
+    Title   : 00000PORTRAIT 00000 BURST20190711153456770.jpg
+    Author  : Guterman1
+    Licence : CC BY-SA 4.0
+    Terms   : https://creativecommons.org/licenses/by-sa/4.0
+    Source  : https://commons.wikimedia.org/wiki/File%3A00000PORTRAIT_00000_BURST20190711153456770.jpg
+
+20. student-08.jpg
+    Title   : 01AR700059-Edit.jpg
+    Author  : Nellacphoto
+    Licence : CC BY 4.0
+    Terms   : https://creativecommons.org/licenses/by/4.0
+    Source  : https://commons.wikimedia.org/wiki/File%3A01AR700059-Edit.jpg
+
+21. student-09.jpg
+    Title   : 01AR700290-Edit.jpg
+    Author  : Nellacphoto
+    Licence : CC BY 4.0
+    Terms   : https://creativecommons.org/licenses/by/4.0
+    Source  : https://commons.wikimedia.org/wiki/File%3A01AR700290-Edit.jpg
+
+22. student-10.jpg
+    Title   : 01AR700381-Edit.jpg
+    Author  : Nellacphoto
+    Licence : CC BY 4.0
+    Terms   : https://creativecommons.org/licenses/by/4.0
+    Source  : https://commons.wikimedia.org/wiki/File%3A01AR700381-Edit.jpg
+
+23. student-11.jpg
+    Title   : 1 DSC 3470.jpg
+    Author  : Polarbear2050
+    Licence : CC BY-SA 4.0
+    Terms   : https://creativecommons.org/licenses/by-sa/4.0
+    Source  : https://commons.wikimedia.org/wiki/File%3A1_DSC_3470.jpg
+
+================================================================================================
+
+TYPEFACES
+
+Space Grotesk - Florian Karsten. SIL Open Font Licence 1.1.
+    assets/fonts/SpaceGrotesk-400.ttf, SpaceGrotesk-500.ttf, SpaceGrotesk-600.ttf, SpaceGrotesk-700.ttf
+    Licence text: assets/fonts/OFL-spacegrotesk.txt
+    Source: https://fonts.google.com/specimen/Space+Grotesk
+
+Inter - Rasmus Andersson. SIL Open Font Licence 1.1.
+    assets/fonts/Inter-400.ttf, Inter-500.ttf, Inter-600.ttf, Inter-700.ttf
+    Licence text: assets/fonts/OFL-inter.txt
+    Source: https://fonts.google.com/specimen/Inter
+
+JetBrains Mono - JetBrains. SIL Open Font Licence 1.1.
+    assets/fonts/JetBrainsMono-400.ttf, JetBrainsMono-500.ttf, JetBrainsMono-600.ttf
+    Licence text: assets/fonts/OFL-jetbrainsmono.txt
+    Source: https://fonts.google.com/specimen/JetBrains+Mono
+
+No other third party code, icons or images are used. Icons are drawn in code.

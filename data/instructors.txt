@@ -1,0 +1,5 @@
+INS-01|Hala|Mansour|h.mansour@aula.edu.eg|+20 100 111 2201|CS|Professor|staff-03.jpg|B-204
+INS-02|Tarek|Fahmy|t.fahmy@aula.edu.eg|+20 100 111 2202|IS|Associate Professor|staff-02.jpg|C-112
+INS-03|Nourhan|Adel|n.adel@aula.edu.eg|+20 100 111 2203|AI|Professor|staff-04.jpg|D-301
+INS-04|Omar|Sherif|o.sherif@aula.edu.eg|+20 100 111 2204|SE|Lecturer|staff-01.jpg|B-118
+INS-05|Karim|Nabil|k.nabil@aula.edu.eg|+20 100 111 2205|CS|Assistant Professor|staff-05.jpg|B-220
